@@ -44,4 +44,18 @@ img.img-fluid{border-radius:5px!important;margin-right:20px!important}
   background-color: #c9a24d !important;
   color: #fff !important;
 }
+.properties-section-body.content-area.stock-grid,
+.properties-section-body {
+  background-color: #fbf7f2 !important;
+}
+.price-box span {
+  color: #c9a24d !important;
+}
+.property-title a,
+.detail h1 a,
+.detail h2 a,
+.detail h3 a,
+.title a {
+  color: #2a1f1b !important;
+}
 .detail{border-radius:5px!important;overflow:hidden!important}
