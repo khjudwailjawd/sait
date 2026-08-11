@@ -86,4 +86,8 @@ span.sale,
   background: none !important;
   background-color: transparent !important;
 }
+
+.page-link:active{
+ background-color: #c9a24d !important;
+}
 .detail{border-radius:5px!important;overflow:hidden!important}
