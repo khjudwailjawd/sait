@@ -105,6 +105,6 @@ span.sale,
   background-color: #fff !important;
 }
 .pagination .page-item {
-  margin: 0 4px !important;
-
+  margin: 0 2px !important;
+}
 .detail{border-radius:5px!important;overflow:hidden!important}
