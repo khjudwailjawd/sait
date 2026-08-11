@@ -16,7 +16,7 @@ img.img-fluid{border-radius:5px!important;margin-right:20px!important}
 .tabbing-box .nav-tabs .nav-item.show .nav-link,
 .tabbing-box .nav-tabs .nav-link.active,
 .tabbing-box .nav-tabs .nav-link:hover {
-  background-color: #c9a24d !important;
+  background-color: #2a1f1b !important;
   color: #fff !important;
 }
 
@@ -30,18 +30,18 @@ img.img-fluid{border-radius:5px!important;margin-right:20px!important}
 .irs--sharp .irs-single,
 .search-button,
 .search-button:hover {
-  background: #c9a24d !important;
+  background: #2a1f1b !important;
   border-radius: 2px !important;
 }
 .change-view-btn {
-  color: #c9a24d !important;
-  border-color: #c9a24d !important;
+  color: #2a1f1b !important;
+  border-color: #2a1f1b !important;
   border-radius: 5px !important;
 }
 
 .change-view-btn.active-view-btn,
 .change-view-btn:hover {
-  background-color: #c9a24d !important;
+  background-color: #2a1f1b !important;
   color: #fff !important;
 }
 .properties-section-body.content-area.stock-grid,
@@ -57,5 +57,11 @@ img.img-fluid{border-radius:5px!important;margin-right:20px!important}
 .detail h3 a,
 .title a {
   color: #2a1f1b !important;
+}
+.property-box,
+.property-box .detail,
+.property-box .facilities-list,
+.property-box .footer {
+  background-color: #fff !important;
 }
 .detail{border-radius:5px!important;overflow:hidden!important}
