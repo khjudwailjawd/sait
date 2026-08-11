@@ -90,4 +90,18 @@ span.sale,
 .page-link:active{
  background-color: #c9a24d !important;
 }
+.pagination-box .page-link.active,
+.pagination-box .page-item.active .page-link,
+.page-link:hover {
+  background-color: #c9a24d !important;
+  border-color: #c9a24d !important;
+  color: #fff !important;
+}
+
+.pagination-box .page-link {
+  border-radius: 5px !important;
+}
+.properties-details-page.content-area-6 {
+  background-color: #fff !important;
+}
 .detail{border-radius:5px!important;overflow:hidden!important}
