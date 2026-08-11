@@ -69,6 +69,21 @@ span.sale,
 .rent,
 .sale {
   background-color: #c9a24d !important;
-  color: #2a1f1b !important;
+  color: #fff !important;
+}
+.button-theme,
+.button-theme:hover,
+.button-theme:active,
+.button-theme:focus {
+  background-color: #c9a24d !important;
+  border-color: #c9a24d !important;
+  color: #fff !important;
+  border-radius: 5px !important;
+}
+.irs-from,
+.irs-to,
+.irs-single {
+  background: none !important;
+  background-color: transparent !important;
 }
 .detail{border-radius:5px!important;overflow:hidden!important}
