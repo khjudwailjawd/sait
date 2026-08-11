@@ -1,0 +1,15 @@
+div[class*="category_bg_box"]{position:relative!important;overflow:hidden!important}
+
+.category-title a::before{content:""!important;position:absolute!important;top:0!important;left:0!important;width:100%!important;height:1000px!important;margin-top:-500px!important;z-index:10!important}
+.contact-2{margin-top:50px!important;margin-bottom:50px!important}
+.irs-handle,.rent{border-radius:3px!important}
+.header-bg,.main-header,header{background:#fff!important}
+.header-bg a,.main-header a,header a,.top-menu a{color:#3d2314!important}
+.header-bg a:hover,.main-header a:hover{color:#6a3b1e!important}
+.banner-title,.page-title,h1{font-size:28px!important;font-weight:400!important;text-transform:uppercase!important;letter-spacing:1px!important}
+.bg-grea-3,.content-area-7,.our-team.content-area,.properties-section.stock-list{background:#fbf7f2!important}
+hr{display:none!important}
+.bg-grea-3 h2,.bg-grea-3 p,.content-area-7 h2,.content-area-7 p,.our-team.content-area h2,.our-team.content-area p{color:#2a1f1b!important}
+footer img.f-logo,.main-footer img.f-logo,.footer-inner img.f-logo{display:inline-block!important;box-sizing:border-box!important;width:0!important;height:0!important;padding-left:220px!important;padding-top:30px!important;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg&quot; width="220" height="30"><text x="0" y="22" fill="%23c9a24d" font-size="25" font-weight="bold" font-family="sans-serif">Фэмили Кэпитал</text></svg>') no-repeat left center!important}
+img.img-fluid{border-radius:5px!important;margin-right:20px!important}
+.detail{border-radius:5px!important;overflow:hidden!important}
