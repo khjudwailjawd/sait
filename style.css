@@ -104,4 +104,7 @@ span.sale,
 .properties-details-page.content-area-6 {
   background-color: #fff !important;
 }
+.pagination .page-item {
+  margin: 0 4px !important;
+
 .detail{border-radius:5px!important;overflow:hidden!important}
