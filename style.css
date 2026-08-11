@@ -21,16 +21,27 @@ img.img-fluid{border-radius:5px!important;margin-right:20px!important}
 }
 
 .tabbing-box .nav-tabs .nav-link {
-  border-radius: 5px !important;
+  border-radius: 2px !important;
 }
 .irs--sharp .irs-bar,
 .irs--sharp .irs-handle,
 .irs--sharp .irs-from,
 .irs--sharp .irs-to,
 .irs--sharp .irs-single,
-.widget.advanced-search button[type="submit"],
-.widget.advanced-search .btn{background-color:#c9a24d!important;border-color:#c9a24d!important}
-.irs--sharp .irs-handle{border-radius:3px!important}
-.widget.advanced-search button[type="submit"],
-.widget.advanced-search .btn{border-radius:5px!important;color:#fff!important}
+.search-button,
+.search-button:hover {
+  background: #c9a24d !important;
+  border-radius: 2px !important;
+}
+.change-view-btn {
+  color: #c9a24d !important;
+  border-color: #c9a24d !important;
+  border-radius: 5px !important;
+}
+
+.change-view-btn.active-view-btn,
+.change-view-btn:hover {
+  background-color: #c9a24d !important;
+  color: #fff !important;
+}
 .detail{border-radius:5px!important;overflow:hidden!important}
